@@ -37,7 +37,7 @@ I enjoy transforming ideas into real-world applications using modern web technol
 
 ### ⚙️ Backend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,django,spring,dotnet](https://skillicons.dev/icons?i=nodejs,express)" /> \</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" /> \</p>
 
 ### 🗄️ Database & Storage
 
